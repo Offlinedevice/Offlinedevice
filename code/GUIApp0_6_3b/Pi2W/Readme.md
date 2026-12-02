@@ -13,4 +13,4 @@ Make sure to use the correct 3D file for the lid as the camera modules differ in
 ### Software and operating system
 The full image can be burned to a microSD- card with minimum 32 gb storage. Make sure you use a high quality SD- card.
 Note, the image is only operational with specified hardware stated above. The RFID module is optional.
-The GUIApp.py version 0.6.3b can be installed using GUIApp0_6_3b_Pi2W.tar.gz. It needs the the full image (the operating system) version 0.6.0 or later to be installed first. 
+The GUIApp.py version 0.6.3b can be installed using [GUIApp0_6_3b_Pi2W.tar.gz](https://github.com/Offlinedevice/Offlinedevice/releases/tag/v0.6.3-bt). It needs the the full image (the operating system) version 0.6.0 or later to be installed first. 
