@@ -60,11 +60,11 @@ See also the folder for other featured 3D- parts (such as the Pi 5).
 For printing the Docking station (Raspberry Pi Zero 2W) check out the 3D- files [here](https://github.com/Offlinedevice/Offlinedevice/tree/924e57b3c216d11b1677c1a1f53b54e1da3e4c15/3D/PiZero2W/Dock) and for Pi 5 [here](https://github.com/Offlinedevice/Offlinedevice/tree/924e57b3c216d11b1677c1a1f53b54e1da3e4c15/3D/Pi5/Dock).
 
 ### Download and burn image
-Download the latest full image and verify it with the corresponding signature. Select the one suitable for your system. Latest update files are found [here](https://github.com/Offlinedevice/Offlinedevice/tree/main/code/GUIApp0_6_3).
-* [Raspberry Pi 2 W Image (1,55 gb)](https://www.mediafire.com/file/a6n8zx9tqcxvv47/GUIApp_0_6_3b_Pi2W.img.gz/file)
-* [Raspberry Pi 2 W Image Signature](https://www.mediafire.com/file/9jlhvdwiou6qiml/GUIApp_0_6_3b_Pi2W.img.gz.sig/file)
-* [Raspberry Pi 5 Image (2,53 gb)](https://www.mediafire.com/file/q1cw99llpaba5e7/GUIApp_0_6_3b_Pi5.img.gz/file) 
-* [Raspberry Pi 5 Image Signature](https://www.mediafire.com/file/xxcsf1k0vjbgkhy/GUIApp_0_6_3b_Pi5.img.gz.sig/file)
+Download the latest full image and verify it with the corresponding signature. Select the one suitable for your system. Latest update files are found [here](https://github.com/Offlinedevice/Offlinedevice/tree/main/code/GUIApp0_6_4).
+* [Raspberry Pi 2 W Image (1,55 gb)](https://www.mediafire.com/file/4m2g1ifi03kfs3l/GUIApp_0_6_4_Pi2.img.gz/file)
+* [Raspberry Pi 2 W Image Signature](https://www.mediafire.com/file/2mkki4jrvm4qfje/GUIApp_0_6_4_Pi2.img.gz.sig/file)
+* [Raspberry Pi 5 Image (2,53 gb)](https://www.mediafire.com/file/c87v3hhi7pcmkh0/GUIApp_0_6_4_Pi5.img.gz/file) 
+* [Raspberry Pi 5 Image Signature](https://www.mediafire.com/file/mwh7jfftdzetjcf/GUIApp_0_6_4_Pi5.img.gz.sig/file)
  
 Make sure you have the correct public key (see below) imported to your local keychain. Then place the two downloaded files (the signature and the image) in the same directory and run command: gpg --verify signature_files_name.sig image_files_name.img.gz (insert the real name for the files..).
 
